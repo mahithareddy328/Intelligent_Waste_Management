@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Waste Classification System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>♻ AI Waste Classification System</h1>
+
+    <input type="file" id="imageInput">
+
+    <button onclick="uploadImage()">Predict Waste Type</button>
+
+    <div id="result"></div>
+
+</div>
+
+<script>
+
+function uploadImage() {
+
+    let fileInput = document.getElementById("imageInput");
+    let file = fileInput.files[0];
+
+    let formData = new FormData();
+    formData.append("file", file);
+
+    fetch("/predict", {
+        method: "POST",
+        body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+
+        if(data.error){
+            document.getElementById("result").innerHTML = data.error;
+            return;
+        }
+
+        document.getElementById("result").innerHTML = `
+            <h3>Prediction: ${data.class}</h3>
+            <h3>Confidence: ${data.confidence}%</h3>
+            <p>${data.recommendation}</p>
+            <img src="${data.image_path}" width="200">
+        `;
+    });
+
+}
+
+</script>
+
+</body>
+</html>
