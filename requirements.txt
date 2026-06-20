@@ -1,0 +1,57 @@
+# ==============================================================================
+# INTELLIGENT WASTE MANAGEMENT SYSTEM - DEPENDENCIES
+# ==============================================================================
+# This project uses TensorFlow/Keras for deep learning, Flask for web serving,
+# and standard data science libraries for preprocessing and evaluation.
+# ==============================================================================
+
+# Core ML Framework
+# ─────────────────────────────────────────────────────────────────────────────
+tensorflow>=2.14.0               # Deep learning framework, model training/inference
+keras>=3.0.0                     # Keras API (included with TensorFlow)
+
+# Data Processing & Manipulation
+# ─────────────────────────────────────────────────────────────────────────────
+numpy>=1.24.0                    # Numerical computing, array operations
+pandas>=2.0.0                    # Data manipulation and analysis
+
+# Computer Vision & Image Processing
+# ─────────────────────────────────────────────────────────────────────────────
+opencv-python>=4.8.0             # Image reading, resizing, preprocessing
+pillow>=10.0.0                   # Python Imaging Library, image format support
+scikit-image>=0.21.0             # Image processing utilities (optional enhancement)
+
+# Machine Learning & Metrics
+# ─────────────────────────────────────────────────────────────────────────────
+scikit-learn>=1.3.0              # Class weights, confusion matrix, classification metrics
+
+# Data Visualization
+# ─────────────────────────────────────────────────────────────────────────────
+matplotlib>=3.7.0                # Plotting training curves, confusion matrices
+seaborn>=0.12.0                  # Statistical data visualization, heatmaps
+
+# Web Framework & Deployment
+# ─────────────────────────────────────────────────────────────────────────────
+flask>=2.3.0                     # Web application framework for inference API
+werkzeug>=2.3.0                  # WSGI utilities, file upload handling (dependency of Flask)
+
+# Development & Notebooks
+# ─────────────────────────────────────────────────────────────────────────────
+jupyter>=1.0.0                   # Interactive notebooks for exploration
+jupyterlab>=4.0.0                # Enhanced Jupyter interface (optional)
+ipykernel>=6.25.0                # IPython kernel for Jupyter (optional)
+
+# Utilities
+# ─────────────────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0             # Environment variable management (optional, for config)
+
+# Optional: Model Optimization & Quantization
+# ─────────────────────────────────────────────────────────────────────────────
+# tensorflowjs>=4.0.0            # Convert model to JavaScript (optional)
+# onnx>=1.14.0                   # ONNX model format support (optional)
+# tf2onnx>=1.13.0                # TensorFlow to ONNX conversion (optional)
+
+# Optional: Production Deployment
+# ─────────────────────────────────────────────────────────────────────────────
+# gunicorn>=21.0.0               # Production WSGI server (replace flask.run in prod)
+# python-multipart>=0.0.6        # Multipart form data handling in production
