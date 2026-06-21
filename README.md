@@ -7,7 +7,7 @@ A lightweight local app for classifying waste images into `cardboard`, `glass`, 
 1. Open the project folder:
 
 ```bash
-cd '/Users/saansho/Shared/Files From d.localized/AI and ML projects/Intelligent_Waste_Management'
+cd '.../Intelligent_Waste_Management'
 ```
 
 2. Create and activate the virtual environment:
